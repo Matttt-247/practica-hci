@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | RESPIRA</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="../iconos/favicon.svg">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/hu-01.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="HU-01.html">
+      <span class="brand__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 1.3.3 2.4.7 3.3C6 15 9 11.5 14 9.5 10.5 12 8 15.5 7.3 20c.9.4 2 .6 3 .6C17 20.6 20 14 20 4Z"/></svg></span>
+      <span><span class="brand__name">RESPIRA</span><span class="brand__tag">Salud y bienestar</span></span>
+    </a>
+    <button class="hamburguesa" id="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir menú">
+      <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="texto-menu">Menú</span>
+    </button>
+    <nav class="navegacion" id="navegacion" aria-label="Navegación principal">
+      <ul class="nav">
+        <li><a href="HU-01.html#inicio" class="active">Inicio</a></li>
+        <li><a href="HU-01.html#nosotros">Nosotros</a></li>
+        <li>
+          <details class="dropdown" id="resolver">
+            <summary>Resolver</summary>
+            <ul class="submenu">
+              <li><a href="HU-02.html">Explorar temas</a></li>
+              <li><a href="HU-03.html">Herramientas de calma</a></li>
+              <li><a href="HU-01.html#planes">Planes</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- HERO: único h1 de la página. -->
+  <section id="inicio" class="hero" aria-labelledby="titulo">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow">Respira · Salud y bienestar</p>
+        <h1 id="titulo">Encuentra tu calma,<br>un respiro a la vez.</h1>
+        <p class="lead">Dedica un momento a respirar y liberar tensión. Accede a herramientas prácticas sin registro ni suscripción.</p>
+        <a class="btn" href="HU-03.html">Continuar sin registro</a>
+        <a class="link" href="recursos.html">Conocer la iniciativa</a>
+        <p class="note">Un caso ficticio para aprender HTML y CSS.</p>
+      </div>
+      <figure class="postcard">
+        <img class="photo" src="../imagenes/hombre-meditando.jpg" alt="Hombre meditando recostado con auriculares" width="1000" height="667">
+        <figcaption>Un momento para ti.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="nosotros" class="section section--alt">
+    <div class="container two-col two-col--even">
+      <img class="photo" src="../imagenes/mujer-bosque.jpg" alt="Mujer en la naturaleza escuchando con auriculares" width="1000" height="667" loading="lazy">
+      <div>
+        <p class="eyebrow">ODS 3 · Salud y bienestar</p>
+        <h2>Cuidar tu calma también es salud.</h2>
+        <p class="lead">RESPIRA es una plataforma ficticia de herramientas para calma y bienestar. Muchas personas sienten estrés y no saben por dónde empezar.</p>
+        <h3>Nuestra propuesta</h3>
+        <p class="lead">Reunir información confiable, ejercicios breves y programas de meditación en una sola web.</p>
+        <p class="lead">El caso se vincula de forma pedagógica con el ODS 3: salud y bienestar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="container">
+      <p class="eyebrow">Un recorrido sencillo</p>
+      <h2>Del “estoy tenso” al “respiro mejor”.</h2>
+      <div class="cards">
+        <article class="card"><span class="card__num">01 / Explora</span><h3>Información que cuida</h3><p>Elige un tema de salud y lee una referencia de ejemplo.</p><a href="HU-02.html">Explorar temas</a></article>
+        <article class="card"><span class="card__num">02 / Practica</span><h3>Herramientas prácticas</h3><p>Prueba un ejercicio corto sin registro.</p><a href="HU-03.html">Ver ejercicios</a></article>
+        <article class="card"><span class="card__num">03 / Avanza</span><h3>Plan de meditación</h3><p>Conoce el plan mensual y simula la suscripción.</p><a href="#planes">Ver planes</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HU-02: Explorar información por tema (la búsqueda abre HU-02.html con ?q=). -->
+  <section id="explorar" class="section section--alt">
+    <div class="container">
+      <p class="eyebrow">HU-02 · Información que cuida</p>
+      <h2>¿Qué quieres conocer hoy?</h2>
+      <p class="lead">Busca un tema o elige una categoría. Son referencias de demostración, no consejo médico.</p>
+
+      <form action="HU-02.html" method="get" class="search">
+        <label for="busqueda" class="sr-only">Buscar un tema de salud</label>
+        <input id="busqueda" name="q" type="text" required maxlength="60" placeholder="Ejemplo: salud mental" autocomplete="off">
+        <input type="submit" value="Buscar">
+      </form>
+      <p class="frequent">Búsquedas frecuentes:
+        <a href="HU-02.html?q=Tuberculosis">Tuberculosis</a>
+        <a href="HU-02.html?q=Salud+mental">Salud mental</a>
+        <a href="HU-02.html?q=Vacunación">Vacunación</a>
+      </p>
+
+      <fieldset class="tabs"><legend>Explora por tema</legend>
+        <input type="radio" name="tema" id="t-mental" checked><label for="t-mental">Salud mental</label>
+        <input type="radio" name="tema" id="t-vacunas"><label for="t-vacunas">Vacunación</label>
+        <input type="radio" name="tema" id="t-nutricion"><label for="t-nutricion">Nutrición</label>
+        <input type="radio" name="tema" id="t-respiratorias"><label for="t-respiratorias">Enfermedades respiratorias</label>
+        <div class="results">
+          <div class="answer t-mental"><p class="eyebrow">Tema 01</p><h3>Cuidar la mente también es salud</h3><p>Referencia de ejemplo sobre bienestar emocional: reconocer el estrés, pedir apoyo y crear pausas durante el día.</p></div>
+          <div class="answer t-vacunas"><p class="eyebrow">Tema 02</p><h3>Vacunarse protege a toda la comunidad</h3><p>Referencia de ejemplo sobre vacunación: por qué los calendarios importan y dónde consultar con un profesional.</p></div>
+          <div class="answer t-nutricion"><p class="eyebrow">Tema 03</p><h3>Comer bien es una forma de cuidarte</h3><p>Referencia de ejemplo sobre nutrición: variedad de alimentos, hidratación y hábitos sencillos.</p></div>
+          <div class="answer t-respiratorias"><p class="eyebrow">Tema 04</p><h3>Respirar mejor, vivir mejor</h3><p>Referencia de ejemplo sobre salud respiratoria: señales de alerta y hábitos de prevención.</p></div>
+        </div>
+      </fieldset>
+      <p class="note">Referencias inventadas. No sustituyen la orientación de un profesional de salud.</p>
+    </div>
+  </section>
+
+  <!-- HU-03: Herramientas de calma sin registro. -->
+  <section id="herramientas" class="section">
+    <div class="container">
+      <p class="eyebrow">HU-03 · Acceso inmediato</p>
+      <h2>Herramientas prácticas.</h2>
+      <p class="lead">Ejercicios cortos para calma, atención y bienestar diario. Sin registro obligatorio.</p>
+      <fieldset class="tabs"><legend>Elige un ejercicio</legend>
+        <input type="radio" name="ejercicio" id="e-alivio" checked><label for="e-alivio">Alivio rápido</label>
+        <input type="radio" name="ejercicio" id="e-respiracion"><label for="e-respiracion">Respiración consciente</label>
+        <input type="radio" name="ejercicio" id="e-meditacion"><label for="e-meditacion">Meditación corta</label>
+        <input type="radio" name="ejercicio" id="e-pausa"><label for="e-pausa">Pausa activa</label>
+        <input type="radio" name="ejercicio" id="e-dormir"><label for="e-dormir">Antes de dormir</label>
+        <div class="results">
+          <div class="answer e-alivio"><p class="eyebrow">Ejercicio 01</p><h3>Alivio rápido · 3 min</h3><p>Ejercicio corto para soltar tensión: relaja hombros, cuello y mandíbula.</p></div>
+          <div class="answer e-respiracion"><p class="eyebrow">Ejercicio 02</p><h3>Respiración consciente · 5 min</h3><p>Inhala contando hasta 4, sostén 2 y exhala contando hasta 6.</p></div>
+          <div class="answer e-meditacion"><p class="eyebrow">Ejercicio 03</p><h3>Meditación corta · 4 min</h3><p>Lleva tu atención a la respiración y vuelve a ella cada vez que te distraigas.</p></div>
+          <div class="answer e-pausa"><p class="eyebrow">Ejercicio 04</p><h3>Pausa activa · 2 min</h3><p>Estira brazos y espalda para renovar la atención entre tareas.</p></div>
+          <div class="answer e-dormir"><p class="eyebrow">Ejercicio 05</p><h3>Antes de dormir · 6 min</h3><p>Baja el ritmo con respiración lenta y relajación progresiva.</p></div>
+        </div>
+      </fieldset>
+      <p class="note">Ejercicios de ejemplo para fines educativos. No reemplazan atención profesional.</p>
+    </div>
+  </section>
+
+  <!-- HU-01: Planes de meditación y pago simulado. -->
+  <section id="planes" class="section section--alt">
+    <div class="container">
+      <p class="eyebrow">HU-01 · Planes</p>
+      <h2>Hacemos que el primer paso sea fácil.</h2>
+      <p class="lead">Meditar puede parecer abrumador. Elige una categoría y conoce lo que incluye el plan.</p>
+      <fieldset class="tabs"><legend>Categorías de contenido</legend>
+        <input type="radio" name="categoria" id="c-principiantes" checked><label for="c-principiantes">Para principiantes</label>
+        <input type="radio" name="categoria" id="c-sabiduria"><label for="c-sabiduria">Sabiduría diaria</label>
+        <input type="radio" name="categoria" id="c-cursos"><label for="c-cursos">Cursos</label>
+        <div class="results">
+          <div class="answer c-principiantes"><p class="eyebrow">Categoría 01</p><h3>Hacemos que el primer paso sea fácil</h3><p>Aprende los fundamentos de la meditación, progresa poco a poco y lleva la conciencia plena a tu vida cotidiana.</p></div>
+          <div class="answer c-sabiduria"><p class="eyebrow">Categoría 02</p><h3>Una idea para cada día</h3><p>Recomendaciones, sugerencias y actividades dinámicas para acompañar tu rutina.</p></div>
+          <div class="answer c-cursos"><p class="eyebrow">Categoría 03</p><h3>Programas de corta, media y larga duración</h3><p>Una sección amplia de cursos para avanzar a tu ritmo.</p></div>
+          <a class="btn" href="#checkout">Comenzar plan mensual nivel 1 por 2,99 US$/mes</a>
+        </div>
+      </fieldset>
+      <p class="note">*Esta funcionalidad está incluida en el plan de pago.</p>
+    </div>
+  </section>
+
+  <section id="checkout" class="section">
+    <div class="container two-col two-col--even">
+      <div>
+        <p class="eyebrow">HU-01 · Pago simulado</p>
+        <h2>Estás accediendo al plan mensual de nivel 1.</h2>
+        <p class="lead">Este plan incluye:</p>
+        <ul class="checklist">
+          <li>Preparación e introducción para principiantes</li>
+          <li>Recomendaciones y actividades para una sabiduría diaria</li>
+          <li>Sección amplia de cursos de corta, media y larga duración</li>
+          <li>¡Y mucho más!</li>
+        </ul>
+        <img class="photo" src="../imagenes/mujer-bosque.jpg" alt="Mujer en la naturaleza escuchando con auriculares" width="1000" height="667" loading="lazy">
+      </div>
+      <form action="confirmacion.html" method="get" class="form">
+        <p class="price"><strong>2,99 US$/mes</strong> · se cobraría cada mes hasta cancelar la suscripción (en un servicio real).</p>
+        <p class="note">Esta práctica no cobra, no guarda datos ni crea cuentas. No ingreses información real.</p>
+        <label for="correo">Correo de prueba</label>
+        <input id="correo" type="email" required placeholder="ana@example.com" autocomplete="off">
+        <div class="check"><input id="acepto" type="checkbox" required><label for="acepto">Entiendo que es una simulación.</label></div>
+        <button type="submit" class="btn">Pagar 2,99 US$/mes (simulado)</button>
+        <a class="link" href="#planes">Volver</a>
+      </form>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container footer__inner">
+    <p><strong>RESPIRA</strong> · Herramientas para calma y bienestar</p>
+    <p>Contacto de ejemplo: hola@ejemplo.org</p>
+    <nav class="social" aria-label="Redes sociales de referencia">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 RESPIRA · Proyecto educativo ficticio · ODS 3 · <a href="../FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

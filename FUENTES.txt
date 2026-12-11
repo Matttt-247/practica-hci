@@ -1,0 +1,4 @@
+Créditos de recursos
+- Iconos: marcadores de posición (reemplazar por los oficiales).
+- Imágenes: colocar hombre-meditando.jpg y mujer-bosque.jpg en /imagenes (agregar autor y licencia aquí).
+- Video: UNESCO, Objetivos de Desarrollo Sostenible (YouTube).

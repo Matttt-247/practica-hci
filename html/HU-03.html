@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herramientas de calma | RESPIRA</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="../iconos/favicon.svg">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/hu-03.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="HU-01.html">
+      <span class="brand__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 1.3.3 2.4.7 3.3C6 15 9 11.5 14 9.5 10.5 12 8 15.5 7.3 20c.9.4 2 .6 3 .6C17 20.6 20 14 20 4Z"/></svg></span>
+      <span><span class="brand__name">RESPIRA</span><span class="brand__tag">Salud y bienestar</span></span>
+    </a>
+    <button class="hamburguesa" id="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir menú">
+      <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="texto-menu">Menú</span>
+    </button>
+    <nav class="navegacion" id="navegacion" aria-label="Navegación principal">
+      <ul class="nav">
+        <li><a href="HU-01.html#inicio">Inicio</a></li>
+        <li><a href="HU-01.html#nosotros">Nosotros</a></li>
+        <li>
+          <details class="dropdown" id="resolver">
+            <summary class="active">Resolver</summary>
+            <ul class="submenu">
+              <li><a href="HU-02.html">Explorar temas</a></li>
+              <li><a href="HU-03.html" class="active" aria-current="page">Herramientas de calma</a></li>
+              <li><a href="HU-01.html#planes">Planes</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- HERO: único h1 de la página. -->
+  <section class="hero" aria-labelledby="titulo">
+    <div class="container">
+      <p class="eyebrow">Acceso inmediato</p>
+      <h1 id="titulo">Encuentra tu calma</h1>
+      <p class="lead">Dedica un momento a respirar y liberar tensión. Accede a herramientas prácticas para mejorar tu bienestar sin necesidad de registro ni suscripción.</p>
+
+      <div class="btn-row">
+        <a class="btn" href="#herramientas">Continuar sin registro</a>
+        <a class="btn btn--secondary" href="#acceso">Iniciar sesión</a>
+      </div>
+
+      <p class="eyebrow" style="margin-top:32px">Nuestras ventajas</p>
+      <div class="chips">
+        <span class="chip chip-activo">Acceso inmediato</span>
+        <span class="chip">Sin registro obligatorio</span>
+        <span class="chip">Ejercicios gratuitos</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="herramientas" class="section section--alt">
+    <div class="container">
+      <p class="eyebrow">HU-03 · Próximo paso</p>
+      <h2>Herramientas prácticas</h2>
+      <p class="lead">Ejercicios cortos para fomentar la calma, mejorar la atención y fortalecer tu bienestar diario.</p>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card__num">01 / Alivio</span>
+          <h3>Alivio rápido</h3>
+          <p>Libera tensiones y recupera la tranquilidad mediante un ejercicio breve.</p>
+          <span class="chip">3 minutos</span>
+          <button type="button" class="btn btn-iniciar-ejercicio" data-titulo="Alivio rápido" data-tiempo="3">Comenzar ejercicio</button>
+        </article>
+        <article class="card">
+          <span class="card__num">02 / Respira</span>
+          <h3>Respiración consciente</h3>
+          <p>Concéntrate en tu respiración y encuentra un momento de tranquilidad.</p>
+          <span class="chip">5 minutos</span>
+          <button type="button" class="btn btn-iniciar-ejercicio" data-titulo="Respiración consciente" data-tiempo="5">Comenzar ejercicio</button>
+        </article>
+        <article class="card">
+          <span class="card__num">03 / Medita</span>
+          <h3>Meditación corta</h3>
+          <p>Dedica unos minutos a conectar contigo y mejorar tu atención.</p>
+          <span class="chip">4 minutos</span>
+          <button type="button" class="btn btn-iniciar-ejercicio" data-titulo="Meditación corta" data-tiempo="4">Comenzar ejercicio</button>
+        </article>
+        <article class="card">
+          <span class="card__num">04 / Muévete</span>
+          <h3>Pausa activa</h3>
+          <p>Realiza una pequeña pausa para relajar el cuerpo y despejar la mente.</p>
+          <span class="chip">2 minutos</span>
+          <button type="button" class="btn btn-iniciar-ejercicio" data-titulo="Pausa activa" data-tiempo="2">Comenzar ejercicio</button>
+        </article>
+        <article class="card">
+          <span class="card__num">05 / Descansa</span>
+          <h3>Antes de dormir</h3>
+          <p>Prepara tu mente para descansar mediante una práctica relajante.</p>
+          <span class="chip">6 minutos</span>
+          <button type="button" class="btn btn-iniciar-ejercicio" data-titulo="Antes de dormir" data-tiempo="6">Comenzar ejercicio</button>
+        </article>
+      </div>
+      <p class="note">Ejercicios de ejemplo para fines educativos. No reemplazan atención profesional.</p>
+    </div>
+  </section>
+
+  <!-- Modal del ejercicio guiado (lo controla hu-03.js) -->
+  <div id="modal-respiracion" class="modal-respiracion" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-contenido">
+      <button id="cerrar-modal" type="button" class="modal-cerrar" aria-label="Cerrar ejercicio">&times;</button>
+      <p class="eyebrow" id="modal-categoria">Ejercicio guiado</p>
+      <h3 id="modal-titulo">Respiración consciente</h3>
+
+      <div class="respirador-container">
+        <div id="circulo-respiracion" class="circulo-respiracion"></div>
+        <span id="texto-indicador" class="texto-indicador" aria-live="polite">Prepárate...</span>
+      </div>
+
+      <p id="modal-tiempo" class="modal-tiempo" aria-hidden="true"></p>
+      <p id="modal-instruccion" class="lead">Sigue el ritmo del círculo para liberar tensión.</p>
+      <button id="btn-detener" type="button" class="btn btn--secondary">Detener ejercicio</button>
+    </div>
+  </div>
+
+  <section id="acceso" class="section">
+    <div class="container cta">
+      <p class="eyebrow">Tu espacio personal</p>
+      <h2>Continúa tu experiencia</h2>
+      <p class="lead">Inicia sesión para acceder a tu espacio personal y continuar utilizando las herramientas de bienestar.</p>
+      <a class="btn" href="HU-01.html#planes">Iniciar sesión</a>
+      <p class="note">¿Prefieres explorar primero? <a class="link" style="margin-left:0" href="HU-02.html">Explorar temas de salud</a></p>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container footer__inner">
+    <p><strong>RESPIRA</strong> · Herramientas para calma y bienestar</p>
+    <p>Contacto de ejemplo: hola@ejemplo.org</p>
+    <nav class="social" aria-label="Redes sociales de referencia">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 RESPIRA · Proyecto educativo ficticio · ODS 3 · <a href="../FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorar temas | RESPIRA</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="../iconos/favicon.svg">
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/busqueda.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="HU-01.html">
+      <span class="brand__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 1.3.3 2.4.7 3.3C6 15 9 11.5 14 9.5 10.5 12 8 15.5 7.3 20c.9.4 2 .6 3 .6C17 20.6 20 14 20 4Z"/></svg></span>
+      <span><span class="brand__name">RESPIRA</span><span class="brand__tag">Salud y bienestar</span></span>
+    </a>
+    <button class="hamburguesa" id="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir menú">
+      <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="texto-menu">Menú</span>
+    </button>
+    <nav class="navegacion" id="navegacion" aria-label="Navegación principal">
+      <ul class="nav">
+        <li><a href="HU-01.html#inicio">Inicio</a></li>
+        <li><a href="HU-01.html#nosotros">Nosotros</a></li>
+        <li>
+          <details class="dropdown" id="resolver">
+            <summary class="active">Resolver</summary>
+            <ul class="submenu">
+              <li><a href="HU-02.html" class="active" aria-current="page">Explorar temas</a></li>
+              <li><a href="HU-03.html">Herramientas de calma</a></li>
+              <li><a href="HU-01.html#planes">Planes</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="recursos.html">Video y guía</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <div class="content">
+
+    <section class="hero">
+      <p class="eyebrow">INFORMACIÓN QUE CUIDA</p>
+      <h1>Explora datos para una vida más saludable</h1>
+      <p class="lead">Encuentra información confiable, indicadores sociosanitarios y recursos para cuidar de ti y de tu comunidad.</p>
+
+      <form class="search" id="searchForm" role="search" action="HU-02.html" method="get">
+        <label for="searchInput" class="sr-only">Buscar un tema de salud</label>
+        <input id="searchInput" name="q" type="text" maxlength="60" placeholder="Busca un tema de salud (ej. Tuberculosis)" autocomplete="off">
+        <button id="searchBtn" type="submit">Buscar</button>
+      </form>
+
+      <p class="frequent">
+        Búsquedas frecuentes:
+        <a href="HU-02.html?q=Tuberculosis">Tuberculosis</a>
+        <a href="HU-02.html?q=Salud+mental">Salud mental</a>
+        <a href="HU-02.html?q=Vacunación">Vacunación</a>
+      </p>
+
+      <!-- Mensaje cuando no hay resultados (lo controla busqueda.js) -->
+      <div id="noResultsContainer" class="no-results-card hidden" role="status">
+        <div class="no-results-icon" aria-hidden="true">🔍</div>
+        <span class="status-badge">SIN RESULTADOS EXACTOS</span>
+        <h3 id="noResultsText">No encontramos resultados exactos.</h3>
+        <p>Puede que haya un pequeño error en la palabra. Tenemos una sugerencia para que sigas explorando:</p>
+        <p class="suggestion-box">¿Quisiste decir: <button type="button" id="suggestionBtn" class="suggestion-link">Tuberculosis</button>?</p>
+        <button type="button" id="resetSearchBtn" class="btn-secondary">Realizar otra búsqueda</button>
+      </div>
+    </section>
+
+    <section class="topics">
+      <p class="eyebrow">EXPLORA POR TEMA</p>
+      <h2>¿Qué quieres conocer hoy?</h2>
+      <p class="lead">Accede rápidamente a información clave sobre salud y bienestar.</p>
+      <ul class="topic-grid">
+        <li><a href="HU-02.html?q=Salud+mental">Salud mental</a></li>
+        <li><a href="HU-02.html?q=Vacunación">Vacunación</a></li>
+        <li><a href="HU-02.html?q=Nutrición">Nutrición</a></li>
+        <li><a href="HU-02.html?q=Respiratorias">Enfermedades respiratorias</a></li>
+      </ul>
+    </section>
+
+    <section id="resultados" class="topics">
+      <p class="eyebrow">Recursos e indicadores sociosanitarios</p>
+      <h2>Resultados</h2>
+      <div class="cards-grid" id="cardsGrid">
+        <article class="card-item" data-title="Incidencia de tuberculosis" data-tags="tuberculosis salud indicador notificados casos">
+          <div class="card-header"><span class="card-category">INDICADOR</span></div>
+          <h3>Incidencia de tuberculosis</h3>
+          <p>Nuevos casos de tuberculosis notificados por cada 100.000 habitantes en la población general.</p>
+          <div class="card-metric"><span class="metric-value">26,8</span><span class="metric-unit">por 100k hab.</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Tuberculosis: prevención y cuidados" data-tags="tuberculosis prevencion cuidados sintomas guia">
+          <div class="card-header"><span class="card-category">FICHA TEMÁTICA</span></div>
+          <h3>Tuberculosis: prevención y cuidados</h3>
+          <p>Conoce los síntomas principales de alerta, formas de transmisión y medidas fundamentales de prevención.</p>
+          <div class="card-metric"><span class="metric-value">Guía</span><span class="metric-unit">Lectura 5 min</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Situación epidemiológica" data-tags="tuberculosis epidemiologia datos tendencia territorio">
+          <div class="card-header"><span class="card-category">RECURSO</span></div>
+          <h3>Situación epidemiológica</h3>
+          <p>Datos y tendencias oficiales sobre la tuberculosis desagregados por regiones y territorio.</p>
+          <div class="card-metric"><span class="metric-value">Datos</span><span class="metric-unit">Serie histórica</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Salud mental y bienestar" data-tags="salud mental bienestar estres ansiedad guia">
+          <div class="card-header"><span class="card-category">FICHA TEMÁTICA</span></div>
+          <h3>Salud mental y bienestar</h3>
+          <p>Estrategias prácticas para el cuidado de la salud mental y líneas de soporte en la comunidad.</p>
+          <div class="card-metric"><span class="metric-value">Guía</span><span class="metric-unit">Lectura 8 min</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Vacunación y calendarios" data-tags="vacunacion vacunas calendario inmunizacion comunidad">
+          <div class="card-header"><span class="card-category">FICHA TEMÁTICA</span></div>
+          <h3>Vacunación y calendarios</h3>
+          <p>Por qué los calendarios de vacunación importan y dónde consultar con un profesional.</p>
+          <div class="card-metric"><span class="metric-value">Guía</span><span class="metric-unit">Lectura 4 min</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Nutrición y hábitos sencillos" data-tags="nutricion alimentacion hidratacion habitos comida">
+          <div class="card-header"><span class="card-category">FICHA TEMÁTICA</span></div>
+          <h3>Nutrición y hábitos sencillos</h3>
+          <p>Variedad de alimentos, hidratación y hábitos para cuidarte día a día.</p>
+          <div class="card-metric"><span class="metric-value">Guía</span><span class="metric-unit">Lectura 6 min</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+        <article class="card-item" data-title="Enfermedades respiratorias" data-tags="enfermedades respiratorias respiracion pulmones asma prevencion">
+          <div class="card-header"><span class="card-category">FICHA TEMÁTICA</span></div>
+          <h3>Enfermedades respiratorias</h3>
+          <p>Señales de alerta y hábitos de prevención para respirar mejor.</p>
+          <div class="card-metric"><span class="metric-value">Guía</span><span class="metric-unit">Lectura 5 min</span></div>
+          <button type="button" class="card-link">Ver detalle ↗</button>
+        </article>
+      </div>
+      <p class="note">Referencias inventadas. No sustituyen la orientación de un profesional de salud.</p>
+    </section>
+
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer__inner">
+    <p><strong>RESPIRA</strong> · Herramientas para calma y bienestar</p>
+    <p>Contacto de ejemplo: hola@ejemplo.org</p>
+    <nav class="social" aria-label="Redes sociales de referencia">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="../iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+    </nav>
+    <p>© 2026 RESPIRA · Proyecto educativo ficticio · ODS 3 · <a href="../FUENTES.txt">Créditos de recursos</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
